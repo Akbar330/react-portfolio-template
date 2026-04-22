@@ -1,70 +1,66 @@
-# Getting Started with Create React App
+# Portfolio Template (React + Motion + Three.js)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, single-page portfolio template with polished animations, a branching education “tree”, and an optional Three.js hero background sequence.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- Sticky animated navbar + active section indicator
+- Scroll progress bar
+- Hero with motion typography + optional Three.js scene (sequence animation)
+- Branching education tree (short + scannable)
+- Skills cards, Tech Stack marquee, Projects grid, Contact section
+- Respects `prefers-reduced-motion`
 
-### `npm start`
+## Tech
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- React (Create React App)
+- React Bootstrap + Bootstrap
+- Framer Motion
+- Three.js (hero background)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Getting started
 
-### `npm test`
+```bash
+npm install
+npm start
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Build for production:
 
-### `npm run build`
+```bash
+npm run build
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Run tests:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```bash
+npm test -- --watchAll=false
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Customize
 
-### `npm run eject`
+Quick places to edit:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- Brand/name in navbar: `src/components/NavBar.js`
+- Hero headline/subtitle: `src/components/sections/Hero.js`
+- Education items: `src/components/sections/Education.js`
+- Tech stack list: `src/components/sections/TechStack.js`
+- Project cards/links: `src/components/sections/Projects.js`
+- Contact email + social links: `src/components/sections/Contact.js`
+- Colors/spacing/styles: `src/App.css`
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Three.js notes
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+The hero scene uses **WebGL2**. If a device/browser only supports WebGL1, the scene will automatically skip (so the page still renders normally).
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Edit the sequence timing/keyframes in:
 
-## Learn More
+- `src/components/ThreeHeroScene.js` (`keyframes`)
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Deployment
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+This is a standard CRA app. Deploy the `build/` output to any static host (Vercel, Netlify, GitHub Pages, Cloudflare Pages, etc.).
 
-### Code Splitting
+## License
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+MIT (recommended). If you want, add a `LICENSE` file and update this section.
